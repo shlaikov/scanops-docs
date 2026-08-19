@@ -1,5 +1,7 @@
 ---
 title: POST /api/link/check
+description: "POST /api/link/check — проверка адреса сайта по независимым спискам угроз и реестру блокировок. Проверка идёт по хосту."
+order: 2
 ---
 
 # POST /api/link/check

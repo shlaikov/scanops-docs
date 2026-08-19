@@ -1,5 +1,7 @@
 ---
 title: MCP
+description: "Подключение ScanOps к ИИ-ассистентам по Model Context Protocol: ассистент сам запускает сканы, читает отчёты и смотрит доступность доменов."
+order: 3
 ---
 
 # MCP (Model Context Protocol)

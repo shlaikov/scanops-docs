@@ -1,5 +1,7 @@
 ---
 title: Yandex Cloud Marketplace
+description: "Покупка подписки ScanOps через Yandex Cloud Marketplace: привязка к команде, биллинг на стороне Yandex Cloud, отмена в конце периода."
+order: 7
 ---
 
 # Yandex Cloud Marketplace
