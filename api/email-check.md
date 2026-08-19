@@ -1,5 +1,7 @@
 ---
 title: POST /api/email/check
+description: "POST /api/email/check — факты об адресе почты: репутация домена, наличие в известных утечках, проблемы почтовой аутентификации."
+order: 3
 ---
 
 # POST /api/email/check

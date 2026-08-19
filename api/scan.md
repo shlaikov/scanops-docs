@@ -1,5 +1,7 @@
 ---
 title: POST /api/scan
+description: "POST /api/scan — пассивный скан безопасности сайта: разбор публичных данных, DNS и TLS без нагрузки на сайт, бюджет 20 секунд."
+order: 1
 ---
 
 # POST /api/scan

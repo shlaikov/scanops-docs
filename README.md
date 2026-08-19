@@ -1,5 +1,7 @@
 ---
 title: Документация ScanOps
+description: "Документация ScanOps: публичный API, MCP, CLI и агент, вебхуки мониторинга, тарифы и покупка через Yandex Cloud Marketplace."
+order: 0
 ---
 
 # ScanOps
